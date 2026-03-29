@@ -35,6 +35,9 @@ importers:
       expo-image:
         specifier: 55.0.7-canary-20260328-bdc6273
         version: 55.0.7-canary-20260328-bdc6273(expo@55.0.10-canary-20260328-bdc6273)(react-native-web@0.21.2(react-dom@19.2.0(react@19.2.0))(react@19.2.0))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.0))(react@19.2.0)
+      expo-image-picker:
+        specifier: 55.0.15-canary-20260328-bdc6273
+        version: 55.0.15-canary-20260328-bdc6273(expo@55.0.10-canary-20260328-bdc6273)
       expo-linking:
         specifier: 55.0.10-canary-20260328-bdc6273
         version: 55.0.10-canary-20260328-bdc6273(expo@55.0.10-canary-20260328-bdc6273)(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.0))(react@19.2.0)(typescript@5.9.3)
@@ -1708,6 +1711,16 @@ packages:
       expo: 55.0.10-canary-20260328-bdc6273
       react: '*'
       react-native: '*'
+
+  expo-image-loader@55.0.1-canary-20260328-bdc6273:
+    resolution: {integrity: sha512-NDrgwgLQUpWJ8+AN4knWKr2EXXsTKvNIyyQ1vRwmSwI4zh4wEQDIBYEGDIAhx3Zrn0DOYU2kCVWjwj6Rqd+xpw==}
+    peerDependencies:
+      expo: 55.0.10-canary-20260328-bdc6273
+
+  expo-image-picker@55.0.15-canary-20260328-bdc6273:
+    resolution: {integrity: sha512-MAYW2vkpX35OVHcc+phKYkgy7gRh796HskevzJzT6HWSQ5NVNbdz+mZK2+/HDnXc2tr8982RANE/GpM7dnXo9Q==}
+    peerDependencies:
+      expo: 55.0.10-canary-20260328-bdc6273
 
   expo-image@55.0.7-canary-20260328-bdc6273:
     resolution: {integrity: sha512-gl/e2yJcFxpk7O/WQwvICTm63fiLT606n1DBIdNueTn27Fd1iaN9s2LXcjp6rxo1PVid0dSNQNu5q2fWXASUZQ==}
@@ -5205,6 +5218,15 @@ snapshots:
       expo: 55.0.10-canary-20260328-bdc6273(@babel/core@7.29.0)(@expo/dom-webview@55.0.4-canary-20260328-bdc6273)(@expo/metro-runtime@55.0.8-canary-20260328-bdc6273)(expo-router@55.0.9-canary-20260328-bdc6273)(react-dom@19.2.0(react@19.2.0))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.0))(react@19.2.0)(typescript@5.9.3)
       react: 19.2.0
       react-native: 0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.0)
+
+  expo-image-loader@55.0.1-canary-20260328-bdc6273(expo@55.0.10-canary-20260328-bdc6273):
+    dependencies:
+      expo: 55.0.10-canary-20260328-bdc6273(@babel/core@7.29.0)(@expo/dom-webview@55.0.4-canary-20260328-bdc6273)(@expo/metro-runtime@55.0.8-canary-20260328-bdc6273)(expo-router@55.0.9-canary-20260328-bdc6273)(react-dom@19.2.0(react@19.2.0))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.0))(react@19.2.0)(typescript@5.9.3)
+
+  expo-image-picker@55.0.15-canary-20260328-bdc6273(expo@55.0.10-canary-20260328-bdc6273):
+    dependencies:
+      expo: 55.0.10-canary-20260328-bdc6273(@babel/core@7.29.0)(@expo/dom-webview@55.0.4-canary-20260328-bdc6273)(@expo/metro-runtime@55.0.8-canary-20260328-bdc6273)(expo-router@55.0.9-canary-20260328-bdc6273)(react-dom@19.2.0(react@19.2.0))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.0))(react@19.2.0)(typescript@5.9.3)
+      expo-image-loader: 55.0.1-canary-20260328-bdc6273(expo@55.0.10-canary-20260328-bdc6273)
 
   expo-image@55.0.7-canary-20260328-bdc6273(expo@55.0.10-canary-20260328-bdc6273)(react-native-web@0.21.2(react-dom@19.2.0(react@19.2.0))(react@19.2.0))(react-native@0.83.4(@babel/core@7.29.0)(@types/react@19.2.14)(react@19.2.0))(react@19.2.0):
     dependencies:
